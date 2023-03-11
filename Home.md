@@ -1,5 +1,5 @@
 
-# # # Setup Connection to the DJI robot using your Local Router 
+# Setup Connection to the DJI robot using your Local Router 
 ```python
 class Robot:
     def __init__(self, drivetrain):
